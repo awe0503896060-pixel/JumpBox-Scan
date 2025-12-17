@@ -1,0 +1,4 @@
+audit_log.txt
+scan_results/
+.DS_Store
+*.log
